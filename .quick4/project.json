@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "repository": "skellyruno/skell-snap",
+  "quick4_commit": "e805e0724ac71ddf58d048eaf4817a8f5660dc99",
+  "inspected_commit": "8a4876259ebf30dd100204be1cf9beae2c3b5f03",
+  "inspected_cmake_blob": null,
+  "mode": "source-needed",
+  "profile": null,
+  "target": null,
+  "option": null,
+  "juce_tag": null,
+  "source_layout": "source-archive plus source-overlay; reassemble using existing verified repository workflow",
+  "verification": "source reassembly, dependency provenance and native checks required"
+}
